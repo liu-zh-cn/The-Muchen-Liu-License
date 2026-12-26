@@ -2,13 +2,13 @@
 
 刘睦辰（GitHub：[@liu-zh-cn](https://github.com/liu-zh-cn)）自拟的一份软件许可证。中英双语，如有争议，以中文版本为准。
 
-当前版本 **1.0.0**。条款以 [`LICENSE`](LICENSE) 正文为准。
+当前版本 **1.0.0**。条款以 [`LICENSE`](the LICENSE) 正文为准。
 
 ## 两份文本
 
 | 文件 | 授权范围 |
 |---|---|
-| [`LICENSE`](LICENSE) | **只适用第 1.0.0 版**。 |
+| [`LICENSE`](the-LICENSE) | **只适用第 1.0.0 版**。 |
 | [`LICENSE-or-later.txt`](LICENSE-or-later.txt) | **第 1.0.0 版，或（由使用人选择）版权持有人发布的任何后续版本**。 |
 
 两份正文只差这一句，其余一字不差。`LICENSE-or-later.txt` 是 1.0.0 版的 or-later 变体，不是一个新版本，正文标题里也标了 `(or-later variant)`。
